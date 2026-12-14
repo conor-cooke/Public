@@ -17,4 +17,5 @@ description: Generate a handover document when a client moves to another CSM or 
    - Recommended first 30 days for the new owner
    - Where everything lives (folder, CRM record, shared drives)
 4. **Draft an intro email** to the client and the new owner in Gmail drafts. Don't send it.
-5. **After the handover**, if the CSM confirms the account has left their book, move the folder to `clients/past/{client}/`. Add a final update log line to `README.md` ("Handed over to {name}") and refresh the **Last updated** stamp.
+5. **In team mode**, change the `Owner` field to the new CSM, commit and push, so the folder moves with the account and the full history stays with it.
+6. **After the handover**, if the account has left the team's book (or, in local mode, the CSM's book), move the folder to `clients/past/{client}/`. Add a final update log line to `README.md` ("Handed over to {name}") and refresh the **Last updated** stamp.

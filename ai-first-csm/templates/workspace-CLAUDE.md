@@ -2,6 +2,7 @@
 
 Owner: {name}, {role}
 CRM: {crm} · Connected: {connected_tools}
+Mode: {local | team}. Shared repo: {private repo URL or none}
 
 ## Layout
 - `clients/current/{client}/`: active clients
@@ -23,4 +24,10 @@ CRM: {crm} · Connected: {connected_tools}
 - After every meeting, save notes in `meetings/` and update `timeline.md`, plus `contacts/contacts.md` if anything changed.
 - Never send emails, change CRM records or share files without explicit approval. Draft them instead.
 - Keep facts and opinions separate: label assumptions as assumptions.
-- Client data stays local. Never commit this workspace to a public repository.
+- Client data stays local or in the private team repo. Never push it to a public repository.
+
+## Team mode (shared private repo)
+- `git pull` before reading or updating a client, so you have teammates' latest changes.
+- After updating a client folder, commit with a clear message (e.g. `harbour-and-pine: meeting notes 2026-12-14`) and push once the CSM approves.
+- Only edit clients you own (the `Owner` field in `README.md`) unless the CSM asks. Teammates' accounts are read-only by default.
+- If a pull brings in a conflict on a `README.md`, keep both changes, merge the update logs by time, and tell the CSM.

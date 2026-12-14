@@ -12,6 +12,11 @@ A Claude Code toolkit that gives customer success managers a structured, AI-read
 5. **Import context.** Point it at local or Google Drive folders with existing account plans, decks and notes. It can **copy** them into each client's folder or **summarise** them into the client's notes. Originals are never moved or deleted.
 6. **Use the skills** day to day. Every skill keeps each client's account summary up to date.
 
+## Local or shared
+The workspace is just folders and Markdown, so you can use it two ways:
+- **Local:** keep it on your machine and open it as a project in Claude Code.
+- **Team:** back it with a **private** company GitHub repo, so other CSMs, managers and new joiners can see every account's history, contacts and projects. Account knowledge then sits with the team, not one person's inbox. Handovers become a change of owner instead of a brain dump, and Claude pulls before reading and commits after every update.
+
 ## Workspace structure
 ```
 csm-workspace/
@@ -54,7 +59,7 @@ It carries a **Last updated** date and time stamp and an **update log**. Every s
 - `templates/workspace-CLAUDE.md`: workspace rules
 
 ## Principles
-- **Client data stays on your machine.** Never commit a workspace to a public repo.
+- **Client data stays private:** on your machine, or in a private company repo. Never push a workspace to a public repo, and check your company's data policy before sharing contact details.
 - **Draft, don't send.** Emails, CRM updates and file shares need your approval.
 - **Read the folder first.** Claude reads the account summary before answering about a client, then checks live sources for anything newer.
 - Built with Claude and Claude Code, for any CS team. All example data is fictional.

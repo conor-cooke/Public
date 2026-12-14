@@ -8,6 +8,7 @@
 
 | Field | Value |
 |---|---|
+| Owner (CSM) | {name} |
 | Status | Current / Past |
 | Segment | |
 | Plan / products | |

@@ -11,6 +11,9 @@ Build a local workspace that gives Claude full context on every client in the CS
 Explain in two or three lines what the setup does, then ask:
 - Their name and role
 - Where to create the workspace (default: `~/csm-workspace`)
+- How they want to keep it:
+  - **Local only:** a private workspace on their machine, opened as a project in Claude Code.
+  - **Shared with the team:** the same workspace, backed by a **private** company GitHub repo, so other CSMs and managers can see accounts and projects. If they choose this, ask for the repo URL (or offer to create one) and check that it's private.
 
 ## 2. Connect Google Workspace
 Check whether Gmail, Google Calendar and Google Drive tools are available in this session.
@@ -62,14 +65,21 @@ Ask: "Do you have existing files for these clients, such as account plans, QBR d
 ## 7. Recent activity (optional)
 Offer to pull the last 90 days of emails and meetings for each current client. Summarise them into `notes/recent-activity.md`, add any key dates to `timeline.md`, and refresh each client's `README.md` (current state, last interaction, timestamp and log line).
 
-## 8. Finish
+## 8. Set up sharing (team mode only)
+- Initialise git in the workspace and connect it to the private company repo. If the repo already holds other CSMs' clients, **merge** into its existing `clients/` folders rather than overwriting them.
+- Add a `.gitignore` covering anything that shouldn't be shared (e.g. `documents/contracts/` or personal notes). Ask what their company's data policy allows.
+- Set the `Owner` field in each client's `README.md`, so teammates know who runs the account.
+- Make the first commit and push, after the CSM approves.
+- Remind them that contact details are personal data, so they should check their company's data protection policy before sharing.
+
+## 9. Finish
 - Write `CLAUDE.md` from `templates/workspace-CLAUDE.md`, filling in their name, CRM and connected tools.
 - Copy `skills/` into the workspace and link `.claude/skills/` to it. On Windows, copy it instead.
 - Summarise what was created: clients set up, files imported and gaps found (e.g. no renewal date).
 - List the skills they can now use: `/call-prep`, `/meeting-notes`, `/qbr-builder`, `/account-summary` and `/handover`.
 
 ## Rules
-- Client data stays local. Never commit the workspace to a public repository.
+- Client data stays on the CSM's machine or in a **private** company repo. Never push a workspace to a public repository.
 - Confirm before creating folders, copying files or writing to the CRM.
 - Read from the CRM by default. Only write back when the CSM asks.
 - Any change to a client folder also updates that client's `README.md`: refresh the current state, the **Last updated** stamp and the update log.
