@@ -1,0 +1,75 @@
+---
+name: csm-setup
+description: Set up an AI-first customer success workspace. Use when a CSM runs /csm-setup or asks to set up their client workspace. Connects to their CRM and Google Workspace, finds their current and past clients, creates a folder for each client, and imports existing files for context.
+---
+
+# CSM workspace setup
+
+Build a local workspace that gives Claude full context on every client in the CSM's book. Work through the steps in order. Ask before creating, moving or copying anything.
+
+## 1. Welcome
+Explain in two or three lines what the setup does, then ask:
+- Their name and role
+- Where to create the workspace (default: `~/csm-workspace`)
+
+## 2. Connect Google Workspace
+Check whether Gmail, Google Calendar and Google Drive tools are available in this session.
+- **Connected:** confirm which account they're signed in to.
+- **Not connected:** explain that connecting them lets the skills read client emails, meetings and shared files. Point them to Claude's connector directory to add Gmail, Google Calendar and Google Drive, then continue.
+
+## 3. Connect the CRM
+Ask: "Which CRM do you use?" (e.g. HubSpot, Salesforce, Gainsight, Zendesk Sell, Pipedrive, other).
+- Check whether tools for that CRM are already available in this session.
+- **Not connected:** help them connect it. Look for the CRM in Claude's connector directory first. Otherwise, ask whether their company has an MCP server for it and help them add it. Don't guess server URLs.
+- **No CRM access:** offer to work from a CSV export or a Google Sheet of their accounts instead.
+
+## 4. Find their clients
+Using the CRM (or the export):
+1. Find the accounts where they're the owner or assigned CSM.
+2. Split them into **current** (active customers) and **past** (churned, closed or handed over to someone else).
+3. Show both lists and ask them to confirm, add or remove clients before anything is created.
+
+## 5. Create the workspace
+Create this structure, using `templates/client/` for each client folder:
+
+```
+csm-workspace/
+├── CLAUDE.md                  # workspace rules (from templates/workspace-CLAUDE.md)
+├── clients/
+│   ├── current/
+│   │   └── {client-name}/     # one folder per current client
+│   └── past/
+│       └── {client-name}/     # churned or handed-over clients, kept for history
+├── skills/                    # pre-made CSM skills (copied from this repo)
+└── .claude/skills/            # links to skills/ so they work as /commands
+```
+
+For each client, fill what's available from the CRM:
+- `README.md`: the **account summary**, covering the account's current state (health, plan, ARR, renewal, key people, open items, risks, opportunities, last interaction and next step). Stamp it with **Last updated** (date and time) and add the first line to its update log.
+- `contacts/contacts.md`: name, role, email, phone, decision-maker or champion, last contact
+- `timeline.md`: key dates (start, renewals, escalations, QBRs)
+
+Use folder names in lowercase with hyphens (e.g. `harbour-and-pine`).
+
+## 6. Import existing context
+Ask: "Do you have existing files for these clients, such as account plans, QBR decks or call notes, in a local folder or Google Drive?"
+- Get the folder path or Drive folder, and match files to clients by name.
+- Ask which they'd prefer:
+  - **Copy:** copy each file into that client's `documents/` folder. Never move or delete originals.
+  - **Summarise only:** read the files and write the key facts into `notes/imported-context.md`, with a link back to each source file.
+- Flag any files you couldn't match to a client.
+
+## 7. Recent activity (optional)
+Offer to pull the last 90 days of emails and meetings for each current client. Summarise them into `notes/recent-activity.md`, add any key dates to `timeline.md`, and refresh each client's `README.md` (current state, last interaction, timestamp and log line).
+
+## 8. Finish
+- Write `CLAUDE.md` from `templates/workspace-CLAUDE.md`, filling in their name, CRM and connected tools.
+- Copy `skills/` into the workspace and link `.claude/skills/` to it. On Windows, copy it instead.
+- Summarise what was created: clients set up, files imported and gaps found (e.g. no renewal date).
+- List the skills they can now use: `/call-prep`, `/meeting-notes`, `/qbr-builder`, `/account-summary` and `/handover`.
+
+## Rules
+- Client data stays local. Never commit the workspace to a public repository.
+- Confirm before creating folders, copying files or writing to the CRM.
+- Read from the CRM by default. Only write back when the CSM asks.
+- Any change to a client folder also updates that client's `README.md`: refresh the current state, the **Last updated** stamp and the update log.
