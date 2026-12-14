@@ -1,2 +1,18 @@
-# Public
-A home for vibe-coded tools, Claude skills and side projects, built in public. Expect AI workflows for customer-facing teams, ecommerce and data experiments, and the odd deep dive into how apps work under the hood. Some practical, some just to see if I could. Built with Claude, Claude Code and plenty of curiosity.
+# Hi, I'm Conor 👋
+
+Customer success by trade, AI builder by curiosity. Based in Newcastle upon Tyne, UK.
+
+I've spent 8+ years in SaaS and ecommerce, helping businesses grow through customer success, account management and digital strategy. These days, most of my curiosity goes into building with AI.
+
+**What I'm into**
+- Claude, Claude Code and custom Claude skills
+- Agentic workflows and AI-assisted tools for customer-facing teams
+- Ecommerce, data and dashboards
+- App privacy and security, and how things work under the hood
+
+**What you'll find here**
+Vibe-coded tools, Claude skills and side projects. Some practical, some just because I wanted to see if I could.
+
+**Find me**
+- 🌐 [conor-cooke-cv.lovable.app](https://conor-cooke-cv.lovable.app)
+- 💼 [LinkedIn](https://www.linkedin.com/in/conorcooke/)
