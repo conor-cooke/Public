@@ -1,6 +1,6 @@
 # PROCESS
 
-The full method, start to finish, so the review can be reproduced on your own apps, your own device, and your own accounts. Steps I could not confirm from records are marked **[confirm]**.
+The full method, start to finish, so the review can be reproduced on your own apps, your own device, and your own accounts.
 
 > **Legal and ethical note.** Everything here was done on my own device, with my own accounts, analysing apps I had legitimately installed, for personal research and education. Reverse-engineering apps may be restricted by their terms of service; analysing software on your own device for study/interoperability is treated differently in different jurisdictions. Nothing here involves accessing another person's data or interfering with any service. Do your own due diligence before repeating it.
 
