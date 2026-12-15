@@ -87,6 +87,7 @@ Per-app detail is in [`findings/`](findings/).
 mobile-app-privacy-review/
 ├── README.md              # this file
 ├── PROCESS.md             # full step-by-step method, reproducible
+├── red-pill-speculation.md # SPECULATIVE thought experiment (clearly fenced off from the factual work)
 ├── findings/
 │   ├── instagram.md
 │   ├── tiktok.md
