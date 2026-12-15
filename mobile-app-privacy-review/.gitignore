@@ -1,0 +1,10 @@
+# Never commit raw captures or app binaries
+*.har
+*.apk
+*_capture.json
+*_capture.txt
+captures/
+apks/
+# Python
+__pycache__/
+*.pyc
