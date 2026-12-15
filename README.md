@@ -14,6 +14,7 @@ I've spent 8+ years in SaaS and ecommerce, helping businesses grow through custo
 Vibe-coded tools, Claude skills and side projects. Some practical, some just because I wanted to see if I could.
 
 **Projects**
+- [ai-first-csm](ai-first-csm/) — a Claude Code toolkit that gives customer success managers a structured, AI-ready workspace: a folder per client, a living account summary, and ready-made skills for everyday CSM work. *(In progress.)*
 - [mobile-app-privacy-review](mobile-app-privacy-review/) — an independent static + web-session privacy teardown of three popular Android apps, following OWASP MASVS/MASTG. Includes per-app findings, a full reproducible write-up and reusable analysis scripts.
 
 **Find me**
