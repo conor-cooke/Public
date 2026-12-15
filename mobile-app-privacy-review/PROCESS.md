@@ -11,7 +11,7 @@ The full method, start to finish, so the review can be reproduced on your own ap
 1. Installed an **APK Extractor** app from the Play Store on my Android phone. (These read the list of installed apps and export a selected app's installed package to normal file storage.)
 2. Selected the apps of interest and exported each one.
 3. For each app, the extractor produced a **single base APK** (the split configuration files — per-density, per-language, per-ABI — were not included). A base APK is sufficient for manifest, permission, and bytecode-string analysis.
-4. Transferred the exported APKs off the phone to a computer. **[confirm — transfer method]** (practical options: upload to personal cloud storage and download on the computer; email to self as an attachment/large-file link; or direct USB file transfer. A single base APK is tens of MB and well within normal limits.)
+4. Transferred the exported APKs off the phone by uploading them to **personal cloud storage (Google Drive)**, then downloaded them on the computer and uploaded them into the analysis session. (A single base APK is tens of MB, well within normal limits; USB transfer or emailing them to yourself works equally well.)
 
 **Tip:** the base APK is enough for this kind of review. You do not need the split bundle unless you specifically want per-architecture native libraries.
 
@@ -80,7 +80,10 @@ Where a claim depended on current or external fact rather than the binary in fro
 - a platform's current screenshot-notification behaviour (to correct an outdated assumption I had made); and
 - the **publicly reported 2025 "localhost" web-to-app tracking case** affecting certain Android apps.
 
-Both were checked against public reporting and the findings here were written to align with it. **[confirm — exact source links to be added]**
+Both were checked against public reporting and the findings here were written to align with it. Sources:
+
+- **Screenshot-notification behaviour** — Android Authority, *Does Instagram notify when you take a screenshot?*: <https://www.androidauthority.com/instagram-notify-screenshots-3134432/> (no notification for Stories, posts, or Reels; the exception is disappearing photos/videos in direct messages).
+- **The 2025 "localhost" web-to-app tracking case** — the researchers' disclosure, *Covert Web-to-App Tracking via Localhost on Android* ("Local Mess"): <https://localmess.github.io/> ; and reporting that the technique was paused/removed after disclosure — The Register, 3 June 2025: <https://www.theregister.com/2025/06/03/meta_pauses_android_tracking_tech>.
 
 ## h. Where it stopped, and why
 
@@ -93,7 +96,7 @@ Capturing the **native apps'** live traffic (as opposed to the web client) would
 
 ## Time taken
 
-Spread across several short sessions between early November and mid-December 2026. Hands-on analysis time was a few hours in total. **[confirm — exact hours]** The project is a point-in-time snapshot and is not being actively maintained unless re-run on newer builds.
+Spread across several short sessions between early November and mid-December 2026. Hands-on analysis time was **approximately two hours in total** (not precisely tracked). The project is a point-in-time snapshot and is not being actively maintained unless re-run on newer builds.
 
 ---
 

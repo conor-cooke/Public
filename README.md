@@ -13,6 +13,9 @@ I've spent 8+ years in SaaS and ecommerce, helping businesses grow through custo
 **What you'll find here**
 Vibe-coded tools, Claude skills and side projects. Some practical, some just because I wanted to see if I could.
 
+**Projects**
+- [mobile-app-privacy-review](mobile-app-privacy-review/) — an independent static + web-session privacy teardown of three popular Android apps, following OWASP MASVS/MASTG. Includes per-app findings, a full reproducible write-up and reusable analysis scripts.
+
 **Find me**
 - 🌐 [conor-cooke-cv.lovable.app](https://conor-cooke-cv.lovable.app)
 - 💼 [LinkedIn](https://www.linkedin.com/in/conorcooke/)
