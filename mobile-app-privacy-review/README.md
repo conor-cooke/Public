@@ -1,6 +1,6 @@
 # Mobile App Privacy Review
 
-An independent, self-directed review of what three popular Android apps **declare** they can access and, for one app, what its own web client was **observed** to transmit during normal use. The work follows the structure of the [OWASP Mobile Application Security Verification Standard (MASVS)](https://mas.owasp.org/) and its testing guide (MASTG).
+An independent, self-directed review of what four popular Android apps **declare** they can access and, for one app, what its own web client was **observed** to transmit during normal use. The work follows the structure of the [OWASP Mobile Application Security Verification Standard (MASVS)](https://mas.owasp.org/) and its testing guide (MASTG).
 
 The aim was to understand, factually, the gap between what apps are *built to be able to do* (their declared capability) and what they *actually do* during a session — and to practise the static- and dynamic-analysis workflow end to end.
 
@@ -12,13 +12,14 @@ The aim was to understand, factually, the gap between what apps are *built to be
 |---|---|---|---|
 | Instagram | Android | 453.0.0.57.79 | November 2026 |
 | TikTok | Android | 47.0.3 | November 2026 |
+| Pinterest | Android | 14.47.0 | December 2026 |
 | A major shopping app | Android | *withheld* | November 2026 |
 
-The third app is deliberately **not named** and is kept non-identifiable throughout this repository. Only Instagram and TikTok are named, and only their versions are given.
+One app (the shopping app) is deliberately **not named** and is kept non-identifiable throughout this repository. The others are named, with their versions.
 
 ## Headline findings
 
-1. **Declared permission footprints varied widely** — roughly **76** (Instagram), **63** (TikTok), and **17** (the shopping app).
+1. **Declared permission footprints varied widely** — roughly **76** (Instagram), **63** (TikTok), **32** (Pinterest), and **17** (the shopping app).
 2. **Counter to the common assumption, the photo/social app declared more permissions than the short-video app**, including several more sensitive categories.
 3. **Both social apps ship vendor-family cross-app identifier mechanisms** (components designed to share device/account identifiers across that vendor's own family of apps). The shopping app shipped no such mechanism.
 4. **A live capture of one app's own web session showed continuous, account-linked engagement telemetry** — chiefly video-playback events — uploaded in near-real-time to first-party endpoints.
@@ -27,7 +28,7 @@ The third app is deliberately **not named** and is kept non-identifiable through
 
 ## Approach (summary)
 
-- **Static analysis of all three apps** — parsed each Android package for its manifest, declared permissions, components and exported surface, network-security configuration, and searched the decompiled bytecode (dex) strings for specific patterns (cross-app identifier plumbing; a known historical tracking fingerprint).
+- **Static analysis of all four apps** — parsed each Android package for its manifest, declared permissions, components and exported surface, network-security configuration, and searched the decompiled bytecode (dex) strings for specific patterns (cross-app identifier plumbing; a known historical tracking fingerprint).
 - **Passive dynamic analysis of one app (Instagram), web client only** — captured the traffic of my *own* logged-in web session with browser developer tools, exported it, and analysed which first-party hosts received data, how much, and what *categories* of telemetry were sent.
 - Framed throughout by **OWASP MASVS/MASTG**.
 
@@ -35,17 +36,17 @@ See [`PROCESS.md`](PROCESS.md) for the full, reproducible method.
 
 ## Comparison (by area)
 
-| Area | Instagram | TikTok | Shopping app |
-|---|---|---|---|
-| Minimum Android version | 9 | 6 | 12+ |
-| Declared permissions | ~76 | ~63 | ~17 |
-| Sensitive permissions declared | call log, phone state/number, screen capture, screenshot/record detection, precise location, media-location, contacts, nearby Wi-Fi, mic, camera | overlay, precise + coarse location, media-location, Bluetooth scan/advertise, mic, camera | precise + coarse location, mic, camera |
-| Cross-app identity sharing | Yes (vendor family) | Yes (vendor family) | None observed |
-| Third-party attribution SDK | In-house | Third-party SDK present | Advertising-ID / attribution present |
-| Cleartext HTTP | Not explicitly set | Permitted (opted in) | Explicitly disabled |
-| Exported components (approx.) | 32 act / 16 svc / 18 rcv / 18 prov | 30 act / 17 svc / 12 rcv / 6 prov | 2 act / 1 svc / 3 rcv / 0 prov |
-| Screen-overlay permission | No | Yes | No |
-| Telemetry observed live | Yes (web session) | Not captured | Not captured |
+| Area | Instagram | TikTok | Pinterest | Shopping app |
+|---|---|---|---|---|
+| Minimum Android version | 9 | 6 | 12+ | 12+ |
+| Declared permissions | ~76 | ~63 | ~32 | ~17 |
+| Sensitive permissions declared | call log, phone state/number, screen capture, screenshot/record detection, precise location, media-location, contacts, nearby Wi-Fi, mic, camera | overlay, precise + coarse location, media-location, Bluetooth scan/advertise, mic, camera | contacts, precise + coarse location, screen-capture detection, camera, media; NFC (declared, no code found) | precise + coarse location, mic, camera |
+| Cross-app identity sharing | Yes (vendor family) | Yes (vendor family) | Own account provider only | None observed |
+| Attribution / analytics | In-house | Third-party SDK present | Multiple third-party SDKs (AppsFlyer + Adjust) + Google stack | Advertising-ID / attribution present |
+| Cleartext HTTP | Not explicitly set | Permitted (opted in) | Not explicitly set | Explicitly disabled |
+| Exported components (approx.) | 32 act / 16 svc / 18 rcv / 18 prov | 30 act / 17 svc / 12 rcv / 6 prov | 5 act / 2 svc / 4 rcv / 1 prov | 2 act / 1 svc / 3 rcv / 0 prov |
+| Screen-overlay permission | No | Yes | No | No |
+| Telemetry observed live | Yes (web session) | Not captured | Not captured | Not captured |
 
 Per-app detail is in [`findings/`](findings/).
 
@@ -91,6 +92,7 @@ mobile-app-privacy-review/
 ├── findings/
 │   ├── instagram.md
 │   ├── tiktok.md
+│   ├── pinterest.md
 │   └── shopping-app.md    # anonymised
 └── scripts/
     ├── README.md
