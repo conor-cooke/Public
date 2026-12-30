@@ -1,5 +1,7 @@
 # Findings — A major shopping app (Android)
 
+![Findings for an unnamed major shopping app: about 17 declared permissions, no cross-app identity components found, and unencrypted traffic blocked](../assets/shopping-app.png)
+
 This app is **intentionally anonymised**. Its name, package identifier, publisher, version, and any brand-pointing strings, permission names, libraries, class names, or domains have been removed and are described only in generic terms. It is referred to only as *"a major shopping app"*.
 
 - **Category:** mainstream e-commerce / shopping

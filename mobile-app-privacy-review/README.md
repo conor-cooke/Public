@@ -92,7 +92,11 @@ mobile-app-privacy-review/
 ├── PROCESS.md             # full step-by-step method, reproducible
 ├── red-pill-speculation.md # SPECULATIVE thought experiment (clearly fenced off from the factual work)
 ├── assets/
-│   └── infographic.png    # visual summary of the findings
+│   ├── infographic.png    # visual summary of all four apps
+│   ├── instagram.png      # one findings image per app
+│   ├── tiktok.png
+│   ├── pinterest.png
+│   └── shopping-app.png
 ├── findings/
 │   ├── instagram.md
 │   ├── tiktok.md

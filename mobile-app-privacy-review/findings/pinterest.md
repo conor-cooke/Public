@@ -1,5 +1,7 @@
 # Findings — Pinterest (Android)
 
+![Pinterest findings: about 32 declared permissions, account sharing limited to its own account, and several third-party SDKs built in](../assets/pinterest.png)
+
 - **Package:** `com.pinterest`
 - **Version analysed:** 14.47.0
 - **Minimum / target Android:** 12 / recent (SDK 36)

@@ -1,5 +1,7 @@
 # Findings — Instagram (Android)
 
+![Instagram findings: about 76 declared permissions, built-in cross-app identity components, and what one live web session sent](../assets/instagram.png)
+
 - **Package:** `com.instagram.android`
 - **Version analysed:** 453.0.0.57.79
 - **Minimum / target Android:** 9 / recent (SDK 37)

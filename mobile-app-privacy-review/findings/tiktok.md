@@ -1,5 +1,7 @@
 # Findings — TikTok (Android)
 
+![TikTok findings: about 63 declared permissions, built-in cross-app identity components, unencrypted traffic allowed, and a third-party attribution SDK](../assets/tiktok.png)
+
 - **Package:** `com.zhiliaoapp.musically`
 - **Version analysed:** 47.0.3
 - **Minimum / target Android:** 6 / recent (SDK 36)
