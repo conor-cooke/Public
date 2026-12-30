@@ -7,7 +7,7 @@ A Claude Code toolkit that gives customer success managers a structured, AI-read
 ## How it works
 1. **Install** the toolkit and run `/csm-setup`.
 2. **Connect your tools.** Setup checks for Gmail, Google Calendar, Google Drive and (optionally) Slack, asks which CRM you use, and helps you connect it (via Claude's connector directory or your company's MCP server). No CRM access? It can work from a CSV or Google Sheet instead.
-3. **Add your context.** Tell it your role, targets, team and company structure, or share a job description or a screenshot of your org chart. It can also look at Slack groups to help map your team. You confirm everything before it's saved, and you can skip any of it.
+3. **Add your context.** Tell it your role, targets, line manager, peers, and how your department and company are structured, or share a job description or a screenshot of your org chart. It can also look at Slack groups to help map your team. You confirm everything before it's saved, and you can skip any of it.
 4. **Find your book.** It pulls the accounts you own from the CRM, splits them into **current** and **past** clients, and asks you to confirm the lists.
 5. **Build the workspace.** It creates a folder for each client, filled with what the CRM knows.
 6. **Import client files.** Point it at local or Google Drive folders with existing account plans, decks and notes. It can **copy** them into each client's folder or **summarise** them into the client's notes. Originals are never moved or deleted.
@@ -24,8 +24,8 @@ csm-workspace/
 ├── CLAUDE.md                      # workspace rules for Claude
 ├── context/
 │   ├── me/                        # your role and targets: personal, never shared
-│   ├── team.md                    # colleagues, reporting lines, escalation routes
-│   └── company.md                 # products, structure, who owns what
+│   ├── team.md                    # management line, peers, seniority, escalation routes
+│   └── company.md                 # products, leadership, who owns what
 ├── clients/
 │   ├── current/
 │   │   └── {client}/

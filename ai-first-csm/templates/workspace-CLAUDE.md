@@ -8,7 +8,7 @@ Mode: {local | team}. Shared repo: {private repo URL or none}
 - `clients/current/{client}/`: active clients
 - `clients/past/{client}/`: churned or handed-over clients (read for history; don't update unless asked)
 - `context/me/`: the CSM's role and targets (personal, never shared)
-- `context/team.md` and `context/company.md`: colleagues, escalation routes and how the company works
+- `context/team.md` and `context/company.md`: the management line, peers, seniority, escalation routes and how the company works
 - `skills/`: CSM skills, available as /commands
 
 ## Each client folder
@@ -23,7 +23,7 @@ Mode: {local | team}. Shared repo: {private repo URL or none}
 ## Rules
 - **Every interaction with a client folder updates its `README.md`:** refresh the current state (health, open items, last interaction, next step), set **Last updated** to the current date and time with who or what made the change, and add a line to the top of the update log. Keep it to one screen, so it reads at a glance.
 - Before answering about a client, read their `README.md` first, then check the CRM, Gmail and Calendar for anything newer.
-- Use `context/` to decide what matters most to this CSM and which colleague to involve. If a file is missing or blank, carry on without it. Treat `team.md` entries marked unconfirmed as unconfirmed.
+- Use `context/` to decide what matters most to this CSM and which colleague to involve. For escalations, start with the first contact in `team.md`, then the CSM's line manager. Don't suggest skipping a level unless the CSM asks. If a file is missing or blank, carry on without it. Treat `team.md` entries marked unconfirmed as unconfirmed.
 - **Keep internal context internal:** never put the CSM's targets, or notes from `context/`, in emails, QBRs or anything else a client will see. Never write targets into a client folder either.
 - After every meeting, save notes in `meetings/` and update `timeline.md`, plus `contacts/contacts.md` if anything changed.
 - Never send emails, change CRM records or share files without explicit approval. Draft them instead.
