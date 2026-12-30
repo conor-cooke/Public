@@ -26,7 +26,7 @@ All statements below describe what was **declared** in the package. They do not 
 | Screenshot / screen-record detection | Be notified of screenshots/recordings |
 | Advertising ID / ad attribution | Advertising identifier and ad-measurement APIs |
 
-**What this kind of data could enable (in general).** Location, proximity (Bluetooth/Wi-Fi), and media-EXIF signals can, at scale and as a matter of general practice, support local features and also contribute to location/again device-graph inference. A screen-overlay permission is a powerful UI capability (legitimate uses exist) that other two apps here did not request.
+**What this kind of data could enable (in general).** Location, proximity (Bluetooth/Wi-Fi), and media-EXIF signals can, at scale and as a matter of general practice, support local features and also contribute to location/again device-graph inference. A screen-overlay permission is a powerful UI capability (legitimate uses exist) that the other three apps here did not request.
 
 **What we don't know.** As with any manifest, these are declared capabilities only — not evidence that any is granted, accessed, or used.
 

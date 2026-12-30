@@ -6,6 +6,8 @@ The aim was to understand, factually, the gap between what apps are *built to be
 
 > **Tone and intent.** This is a factual, point-in-time record. It states what was *declared* in each app package or *observed* in one captured session. It makes no claim about how any company processes, stores, or uses data, and makes no allegation of wrongdoing. Declaring a permission is not evidence of misuse.
 
+![Mobile App Privacy Review infographic: declared permissions were about 76 for Instagram, 63 for TikTok, 32 for Pinterest and 17 for an unnamed shopping app, with a summary of what one Instagram web session sent](assets/infographic.png)
+
 ## Apps reviewed
 
 | App | Platform | Version analysed | Analysis date |
@@ -62,7 +64,7 @@ Per-app detail is in [`findings/`](findings/).
 - **My own device and my own account only.** No other person's data was accessed.
 - **Passive observation only.** No requests were modified, crafted, or replayed. No automated probing of production services.
 - **No TLS certificate-pinning bypass**, no rooting, no emulator instrumentation. Live analysis was limited to one app's web client.
-- **Point-in-time snapshot.** App versions and behaviours change; these findings describe specific builds observed in November 2026.
+- **Point-in-time snapshot.** App versions and behaviours change; these findings describe specific builds observed in November and December 2026.
 - **Static analysis shows declared capability, not actual use.** Where something was only declared (not observed in traffic), this is stated.
 
 ## Tools, and how I directed the work
@@ -89,6 +91,8 @@ mobile-app-privacy-review/
 ├── README.md              # this file
 ├── PROCESS.md             # full step-by-step method, reproducible
 ├── red-pill-speculation.md # SPECULATIVE thought experiment (clearly fenced off from the factual work)
+├── assets/
+│   └── infographic.png    # visual summary of the findings
 ├── findings/
 │   ├── instagram.md
 │   ├── tiktok.md

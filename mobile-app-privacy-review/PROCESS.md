@@ -37,11 +37,11 @@ The full method, start to finish, so the review can be reproduced on your own ap
 
 ## d. Static analysis steps
 
-Performed on all three apps:
+Performed on all four apps:
 
 1. **Manifest & identity** — package identifier, version, minimum/target Android versions, main entry component.
 2. **Permission extraction** — the full list of declared permissions, separating the standard Android ones from any app-defined custom ones.
-3. **Permission diff** — compared the permission sets across the three apps to see what each requested uniquely and what they shared. (See `scripts/permission_diff.py`.)
+3. **Permission diff** — compared the permission sets across the four apps to see what each requested uniquely and what they shared. (See `scripts/permission_diff.py`.)
 4. **Components & exported surface** — counted activities, services, receivers, and content providers, and identified which were **exported** (reachable by other apps on the device). Exported components are the app's inter-app attack/interaction surface.
 5. **Network-security configuration** — read the `usesCleartextTraffic` flag and whether a custom network-security config was declared (this is where cleartext rules and any certificate-pinning trust anchors live).
 6. **Dex string searches** — extracted strings from the bytecode and grepped for specific patterns:

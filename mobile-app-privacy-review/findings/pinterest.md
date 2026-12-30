@@ -75,4 +75,4 @@ The build was searched for the publicly documented 2025 "localhost" web-to-app t
 
 ## Where it slots in
 
-On declared device access, Pinterest is a **middleweight** — more than a pure shopping app (contacts, precise location, screen-capture detection) but far short of the social giants (no call-log/phone/Bluetooth/overlay/screen-recording reach, secure network default). Its distinctive trait is a **heavier reliance on third-party attribution/analytics SDKs** than the in-house social app. As always, this is declared capability and integrated SDKs — not observed runtime collection.
+On declared device access, Pinterest is a **middleweight** — more than a pure shopping app (contacts, screen-capture detection) but far short of the social giants (no call-log/phone/Bluetooth/overlay/screen-recording reach, secure network default). Its distinctive trait is a **heavier reliance on third-party attribution/analytics SDKs** than the in-house social app. As always, this is declared capability and integrated SDKs — not observed runtime collection.

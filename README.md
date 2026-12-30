@@ -18,7 +18,9 @@ Vibe-coded tools, Claude skills and side projects. Some practical, some just bec
 
   [![AI-first CSM toolkit framework: connect your tools, build a workspace with your context and a folder per client, use six CSM skills](ai-first-csm/assets/framework.png)](ai-first-csm/)
 
-- [mobile-app-privacy-review](mobile-app-privacy-review/) — an independent static + web-session privacy teardown of three popular Android apps, following OWASP MASVS/MASTG. Includes per-app findings, a full reproducible write-up and reusable analysis scripts.
+- [mobile-app-privacy-review](mobile-app-privacy-review/) — an independent static + web-session privacy teardown of four popular Android apps, following OWASP MASVS/MASTG. Includes per-app findings, a full reproducible write-up and reusable analysis scripts.
+
+  [![Mobile App Privacy Review infographic: declared permissions were about 76 for Instagram, 63 for TikTok, 32 for Pinterest and 17 for an unnamed shopping app, with a summary of what one Instagram web session sent](mobile-app-privacy-review/assets/infographic.png)](mobile-app-privacy-review/)
 
 **Find me**
 - 🌐 [conor-cooke-cv.lovable.app](https://conor-cooke-cv.lovable.app)

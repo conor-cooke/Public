@@ -49,7 +49,7 @@ Two declared permissions are worth noting only because they are less obviously n
 
 ## Network security
 
-- `usesCleartextTraffic` was **`false`** — the app **explicitly disallows** unencrypted HTTP. This is the **strongest** network-security default of the three apps reviewed.
+- `usesCleartextTraffic` was **`false`** — the app **explicitly disallows** unencrypted HTTP. This is the **strongest** network-security default of the four apps reviewed.
 - No custom network-security configuration was needed to achieve this.
 - **Minimal exported surface:** only ~2 activities were exported (the main entry point and a deep-link return handler), ~1 service (a standard third-party sign-in revocation endpoint), and a few standard receivers (push / messaging / profile-install). **No content providers were exported.** This is a notably small inter-app attack surface.
 
@@ -71,4 +71,4 @@ A lean permission footprint should **not** be read as "collects little data". Fo
 
 **What this kind of data could enable (in general).** Behavioural and transaction data at scale is the core asset of e-commerce platforms — it supports recommendations, merchandising, pricing, marketing attribution, and audience building, as standard industry practice.
 
-**What we don't know.** This review only examined the app package on the device. It did **not** examine server-side collection or processing, and makes no claim about it. On **device-level intrusiveness alone**, this app was comfortably the least demanding of the three; that is a narrow, specific conclusion and not a judgement about the app's overall data practices.
+**What we don't know.** This review only examined the app package on the device. It did **not** examine server-side collection or processing, and makes no claim about it. On **device-level intrusiveness alone**, this app was comfortably the least demanding of the four; that is a narrow, specific conclusion and not a judgement about the app's overall data practices.
