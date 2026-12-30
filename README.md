@@ -15,6 +15,9 @@ Vibe-coded tools, Claude skills and side projects. Some practical, some just bec
 
 **Projects**
 - [ai-first-csm](ai-first-csm/) — a Claude Code toolkit that gives customer success managers a structured, AI-ready workspace: a folder per client, a living account summary, and ready-made skills for everyday CSM work. *(In progress.)*
+
+  [![AI-first CSM toolkit framework: connect your tools, build a folder per client, use five CSM skills](ai-first-csm/assets/framework.png)](ai-first-csm/)
+
 - [mobile-app-privacy-review](mobile-app-privacy-review/) — an independent static + web-session privacy teardown of three popular Android apps, following OWASP MASVS/MASTG. Includes per-app findings, a full reproducible write-up and reusable analysis scripts.
 
 **Find me**
