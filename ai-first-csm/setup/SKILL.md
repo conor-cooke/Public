@@ -66,7 +66,7 @@ Create this structure, using `templates/client/` for each client folder:
 csm-workspace/
 ├── CLAUDE.md                  # workspace rules (from templates/workspace-CLAUDE.md)
 ├── context/                   # from templates/context/
-│   ├── me/                    # role.md and targets.md: personal, never shared
+│   ├── me/                    # role.md, targets.md and call-reviews/: personal, never shared
 │   ├── team.md                # management line, peers, seniority, escalation routes
 │   ├── company.md             # products, leadership, who owns what
 │   └── connectors.md          # what each connected tool can do
@@ -112,12 +112,12 @@ Offer to pull the last 90 days of emails and meetings for each current client. S
 - Copy `setup/connectors.md` to `context/connectors.md`, so Claude can check what each tool can do later.
 - Copy `skills/` into the workspace and link `.claude/skills/` to it. On Windows, copy it instead.
 - Summarise what was created: clients set up, files imported and gaps found (e.g. no renewal date, or targets skipped).
-- List the skills they can now use: `/call-prep`, `/meeting-notes`, `/qbr-builder`, `/account-summary` and `/handover`.
+- List the skills they can now use: `/call-prep`, `/meeting-notes`, `/call-follow-up`, `/qbr-builder`, `/account-summary` and `/handover`.
 
 ## Rules
 - Client data stays on the CSM's machine or in a **private** company repo. Never push a workspace to a public repository.
 - Confirm before creating folders, copying files or writing to the CRM.
-- Personal targets stay in `context/me/`. Never commit them to a shared repo or include them in anything a client will see.
+- Personal targets and call reviews stay in `context/me/`. Never commit them to a shared repo or include them in anything a client will see.
 - Record only work details about colleagues: name, role, level, team, reporting line and what they handle.
 - Read from the CRM by default. Only write back when the CSM asks.
 - Any change to a client folder also updates that client's `README.md`: refresh the current state, the **Last updated** stamp and the update log.

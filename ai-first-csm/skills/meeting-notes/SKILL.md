@@ -5,6 +5,8 @@ description: Turn a client call's notes or transcript into structured meeting no
 
 # Meeting notes analysis
 
+For a Google Meet call with a transcript, `/call-follow-up` finds it, runs these steps and adds a private call review.
+
 1. **Get the input.** Accept rough notes, a transcript, or a recording summary. Ask which client and date if that isn't clear.
 2. **Analyse it.** Pull out:
    - Summary (3–5 lines)

@@ -50,11 +50,12 @@ Official docs: [Claude Code and MCP](https://code.claude.com/docs/en/mcp) · [Cl
 | **Google Calendar** | Events, shared calendars, availability | Create, update and delete events, respond to invitations |
 | **Google Drive** | Search and read Docs, Sheets, Slides, PDFs and Office files | Upload files, create folders. Share, move and trash files that Claude created |
 
-- **Used by:** `/call-prep` (meeting and email threads), `/account-summary` (anything newer), `/meeting-notes` and `/handover` (Gmail drafts), `/csm-setup` (importing files from Drive).
+- **Used by:** `/call-prep` (meeting and email threads), `/account-summary` (anything newer), `/call-follow-up` (Google Meet transcripts), `/meeting-notes` and `/handover` (Gmail drafts), `/csm-setup` (importing files from Drive).
 - **Limits:** images inside Drive documents aren't read. Large email attachments may not open.
+- **Google Meet transcripts:** saved in the meeting organiser's Drive, in the **Google Meet** folder, with a sub-folder for each meeting. Older files are in **Legacy Meet Recordings** inside it. Transcripts need an eligible Google Workspace plan, such as Business Standard or above, and only cover speech, not chat.
 - **If sign-in fails:** a Google Workspace admin may need to mark Claude as a trusted app.
 
-Official docs: [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors)
+Official docs: [Use Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) · [Google Meet transcripts](https://support.google.com/meet/answer/12849897)
 
 ## Slack
 - **Can read:** messages, files, channels, threads, canvases, user profiles and channel member lists.

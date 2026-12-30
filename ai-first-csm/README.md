@@ -23,7 +23,7 @@ The workspace is just folders and Markdown, so you can use it two ways:
 csm-workspace/
 ├── CLAUDE.md                      # workspace rules for Claude
 ├── context/
-│   ├── me/                        # your role and targets: personal, never shared
+│   ├── me/                        # your role, targets and call reviews: personal, never shared
 │   ├── team.md                    # management line, peers, seniority, escalation routes
 │   ├── company.md                 # products, leadership, who owns what
 │   └── connectors.md              # what each connected tool can do
@@ -49,7 +49,7 @@ Every client folder has a `README.md` showing the account **as it stands right n
 It carries a **Last updated** date and time stamp and an **update log**. Every skill or session that touches the folder refreshes the summary and adds a log line, so you always know how current it is and what changed.
 
 ### Your context
-The skills use `context/` to flag the accounts that matter most to your targets and the colleague to involve. In a team repo, `context/me/` is ignored by Git, so your targets stay on your machine. Targets never go into QBRs, emails or anything else a client sees.
+The skills use `context/` to flag the accounts that matter most to your targets and the colleague to involve. In a team repo, `context/me/` is ignored by Git, so your targets and call reviews stay on your machine. Targets never go into QBRs, emails or anything else a client sees.
 
 ## Skills
 | Command | What it does |
@@ -57,6 +57,7 @@ The skills use `context/` to flag the accounts that matter most to your targets 
 | `/csm-setup` | Connects your tools, learns your role and team, finds your clients, builds the workspace and imports existing files |
 | `/call-prep` | A one-page brief before a client call: context, attendees, risks, agenda and questions |
 | `/meeting-notes` | Turns notes or a transcript into structured notes and actions, and updates the client folder |
+| `/call-follow-up` | Finds a call's Google Meet transcript, writes an executive summary and action points, then privately scores your call handling with pointers to improve |
 | `/qbr-builder` | A QBR narrative, slide outline and talking points from real account data |
 | `/account-summary` | Refreshes a client's account summary, or your whole book |
 | `/handover` | A handover document and intro email, then moves the client to `past/` |
