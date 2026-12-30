@@ -6,8 +6,8 @@ A Claude Code toolkit that gives customer success managers a structured, AI-read
 
 ## How it works
 1. **Install** the toolkit and run `/csm-setup`.
-2. **Connect your tools.** Setup checks for Gmail, Google Calendar, Google Drive and (optionally) Slack, asks which CRM you use, and helps you connect it (via Claude's connector directory or your company's MCP server). No CRM access? It can work from a CSV or Google Sheet instead.
-3. **Add your context.** Tell it your role, targets, line manager, peers, and how your department and company are structured, or share a job description or a screenshot of your org chart. It can also look at Slack groups to help map your team. You confirm everything before it's saved, and you can skip any of it.
+2. **Connect your tools.** Setup checks for Gmail, Google Calendar, Google Drive and (optionally) Slack, asks which CRM you use, and helps you connect it (via Claude's connector directory or your company's MCP server). The [connector reference](setup/connectors.md) covers where to find each one, how to set it up and what it can do. No CRM access? It can work from a CSV or Google Sheet instead.
+3. **Add your context.** Tell it your role, targets, line manager, peers, and how your department and company are structured, or share a job description or a screenshot of your org chart. It can also look at Slack profiles and channels to help map your team. You confirm everything before it's saved, and you can skip any of it.
 4. **Find your book.** It pulls the accounts you own from the CRM, splits them into **current** and **past** clients, and asks you to confirm the lists.
 5. **Build the workspace.** It creates a folder for each client, filled with what the CRM knows.
 6. **Import client files.** Point it at local or Google Drive folders with existing account plans, decks and notes. It can **copy** them into each client's folder or **summarise** them into the client's notes. Originals are never moved or deleted.
@@ -25,7 +25,8 @@ csm-workspace/
 ├── context/
 │   ├── me/                        # your role and targets: personal, never shared
 │   ├── team.md                    # management line, peers, seniority, escalation routes
-│   └── company.md                 # products, leadership, who owns what
+│   ├── company.md                 # products, leadership, who owns what
+│   └── connectors.md              # what each connected tool can do
 ├── clients/
 │   ├── current/
 │   │   └── {client}/
@@ -62,6 +63,7 @@ The skills use `context/` to flag the accounts that matter most to your targets 
 
 ## Repo layout
 - `setup/SKILL.md`: the `/csm-setup` skill
+- `setup/connectors.md`: setup steps, actions and official docs for each connection
 - `skills/`: the pre-made CSM skills
 - `templates/client/`: the folder template for each client
 - `templates/context/`: templates for your role, targets, team and company

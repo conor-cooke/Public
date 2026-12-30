@@ -16,14 +16,17 @@ Explain in two or three lines what the setup does, then ask:
   - **Shared with the team:** the same workspace, backed by a **private** company GitHub repo, so other CSMs and managers can see accounts and projects. If they choose this, ask for the repo URL (or offer to create one) and check that it's private.
 
 ## 2. Connect Google Workspace and Slack
+Read `setup/connectors.md` before this step and step 3. It covers where to find each connection, how to set it up and what it can do.
+
 Check whether Gmail, Google Calendar, Google Drive and Slack tools are available in this session. Slack is optional, and is only used in step 4 to help map their team.
 - **Connected:** confirm which account they're signed in to.
-- **Not connected:** explain that connecting them lets the skills read client emails, meetings and shared files. Point them to Claude's connector directory to add Gmail, Google Calendar, Google Drive and, if they want it, Slack, then continue.
+- **Not connected:** explain that connecting them lets the skills read client emails, meetings and shared files. Point them to Claude's connector directory to add Gmail, Google Calendar, Google Drive and, if they want it, Slack. Give them the setup steps and official link from `setup/connectors.md`, then continue.
 
 ## 3. Connect the CRM
 Ask: "Which CRM do you use?" (e.g. HubSpot, Salesforce, Gainsight, Zendesk Sell, Pipedrive, other).
 - Check whether tools for that CRM are already available in this session.
-- **Not connected:** help them connect it. Look for the CRM in Claude's connector directory first. Otherwise, ask whether their company has an MCP server for it and help them add it. Don't guess server URLs.
+- **Connected:** tell them in a line or two what you can read and what you could update, based on the tools you can actually see.
+- **Not connected:** help them connect it, using that CRM's section in `setup/connectors.md`. If it needs an admin, draft a short request they can send, with the official link. If the CRM isn't listed, look in Claude's connector directory first. Otherwise, ask whether their company has an MCP server for it and help them add it. Don't guess server URLs.
 - **No CRM access:** offer to work from a CSV export or a Google Sheet of their accounts instead.
 
 ## 4. Learn the role, targets and team
@@ -43,10 +46,10 @@ Explain that this helps the skills prioritise the right accounts and point to th
    Offer three ways to share it:
    - **Tell you** in their own words.
    - **Share a screenshot** of an org chart or team page. Take only names, roles, teams and reporting lines. Don't save the image unless they ask.
-   - **Look in Slack**, if it's connected and they agree. Check user groups, profile titles and team channel names. Don't read direct messages or message history.
+   - **Look in Slack**, if it's connected and they agree. Check profile titles, team channel names and who's in those channels. Don't read direct messages or message history.
 4. **Their company:** what it sells, the senior leadership and which department each leader runs, how teams are organised, and who owns onboarding, renewals and expansion.
 
-**Confirm before saving.** Show what you found and ask them to correct it. Slack groups and channels show who works together, not who reports to whom, so never record a reporting line or seniority from Slack alone. Job titles don't settle it either: ask if it isn't clear who is senior to whom. Mark anything they haven't checked as unconfirmed.
+**Confirm before saving.** Show what you found and ask them to correct it. Slack channels show who works together, not who reports to whom, so never record a reporting line or seniority from Slack alone. Job titles don't settle it either: ask if it isn't clear who is senior to whom. Mark anything they haven't checked as unconfirmed.
 
 Keep the answers for step 6, which saves them to `context/`. If a shared workspace already has `context/team.md` or `context/company.md`, show what's there and only ask about gaps or changes.
 
@@ -65,7 +68,8 @@ csm-workspace/
 ├── context/                   # from templates/context/
 │   ├── me/                    # role.md and targets.md: personal, never shared
 │   ├── team.md                # management line, peers, seniority, escalation routes
-│   └── company.md             # products, leadership, who owns what
+│   ├── company.md             # products, leadership, who owns what
+│   └── connectors.md          # what each connected tool can do
 ├── clients/
 │   ├── current/
 │   │   └── {client-name}/     # one folder per current client
@@ -105,6 +109,7 @@ Offer to pull the last 90 days of emails and meetings for each current client. S
 
 ## 10. Finish
 - Write `CLAUDE.md` from `templates/workspace-CLAUDE.md`, filling in their name, CRM and connected tools.
+- Copy `setup/connectors.md` to `context/connectors.md`, so Claude can check what each tool can do later.
 - Copy `skills/` into the workspace and link `.claude/skills/` to it. On Windows, copy it instead.
 - Summarise what was created: clients set up, files imported and gaps found (e.g. no renewal date, or targets skipped).
 - List the skills they can now use: `/call-prep`, `/meeting-notes`, `/qbr-builder`, `/account-summary` and `/handover`.

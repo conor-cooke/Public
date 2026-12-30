@@ -9,6 +9,7 @@ Mode: {local | team}. Shared repo: {private repo URL or none}
 - `clients/past/{client}/`: churned or handed-over clients (read for history; don't update unless asked)
 - `context/me/`: the CSM's role and targets (personal, never shared)
 - `context/team.md` and `context/company.md`: the management line, peers, seniority, escalation routes and how the company works
+- `context/connectors.md`: how to connect each tool, and what it can read and write
 - `skills/`: CSM skills, available as /commands
 
 ## Each client folder
@@ -26,6 +27,7 @@ Mode: {local | team}. Shared repo: {private repo URL or none}
 - Use `context/` to decide what matters most to this CSM and which colleague to involve. For escalations, start with the first contact in `team.md`, then the CSM's line manager. Don't suggest skipping a level unless the CSM asks. If a file is missing or blank, carry on without it. Treat `team.md` entries marked unconfirmed as unconfirmed.
 - **Keep internal context internal:** never put the CSM's targets, or notes from `context/`, in emails, QBRs or anything else a client will see. Never write targets into a client folder either.
 - After every meeting, save notes in `meetings/` and update `timeline.md`, plus `contacts/contacts.md` if anything changed.
+- If a tool is missing or an action fails, check `context/connectors.md` before suggesting a fix. Only offer actions that the tools in this session support.
 - Never send emails, change CRM records or share files without explicit approval. Draft them instead.
 - Keep facts and opinions separate: label assumptions as assumptions.
 - Client data stays local or in the private team repo. Never push it to a public repository.
