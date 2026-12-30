@@ -4,6 +4,8 @@ A Claude Code toolkit that gives customer success managers a structured, AI-read
 
 **Status:** in progress
 
+![AI-first CSM toolkit framework: connect your tools, build a workspace with your context and a folder per client, use six CSM skills](assets/framework.png)
+
 ## How it works
 1. **Install** the toolkit and run `/csm-setup`.
 2. **Connect your tools.** Setup checks for Gmail, Google Calendar, Google Drive and (optionally) Slack, asks which CRM you use, and helps you connect it (via Claude's connector directory or your company's MCP server). The [connector reference](setup/connectors.md) covers where to find each one, how to set it up and what it can do. No CRM access? It can work from a CSV or Google Sheet instead.
