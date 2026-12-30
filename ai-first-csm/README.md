@@ -57,7 +57,7 @@ The skills use `context/` to flag the accounts that matter most to your targets 
 | `/csm-setup` | Connects your tools, learns your role and team, finds your clients, builds the workspace and imports existing files |
 | `/call-prep` | A one-page brief before a client call: context, attendees, risks, agenda and questions |
 | `/meeting-notes` | Turns notes or a transcript into structured notes and actions, and updates the client folder |
-| `/call-follow-up` | Finds a call's Google Meet transcript, writes an executive summary and action points, then privately scores your call handling with pointers to improve |
+| `/call-follow-up` | Finds a call's Google Meet transcript, pairs it with the calendar event for the date, time and attendees, writes an executive summary and action points, then privately scores your call handling with pointers to improve |
 | `/qbr-builder` | A QBR narrative, slide outline and talking points from real account data |
 | `/account-summary` | Refreshes a client's account summary, or your whole book |
 | `/handover` | A handover document and intro email, then moves the client to `past/` |
