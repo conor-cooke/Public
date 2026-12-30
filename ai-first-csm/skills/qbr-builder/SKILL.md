@@ -19,4 +19,6 @@ description: Build a quarterly business review (QBR) for a client. Use when the 
    - Optionally, a deck in the CSM's preferred tool
 5. **Update** `success-plan.md` with the proposed goals, and `README.md` with the next step, a **Last updated** stamp and an update log line.
 
+A QBR is client-facing, so never include the CSM's own targets or anything else from `context/`.
+
 Use only real figures from the data. Flag any gaps instead of estimating.

@@ -5,7 +5,7 @@ description: Generate a handover document when a client moves to another CSM or 
 
 # Handover generator
 
-1. **Confirm** the client, who's receiving it and the handover date.
+1. **Confirm** the client, who's receiving it and the handover date. Check `context/team.md` for the new owner's role and manager.
 2. **Gather** everything from the client folder and CRM: the account summary, history, contacts, open items, risks and commitments.
 3. **Write** `documents/handover-{YYYY-MM-DD}.md`:
    - Account at a glance (from `README.md`)
@@ -15,6 +15,7 @@ description: Generate a handover document when a client moves to another CSM or 
    - Risks and live issues
    - Opportunities in progress
    - Recommended first 30 days for the new owner
+   - Internal contacts and escalation routes for this account (from `context/team.md`)
    - Where everything lives (folder, CRM record, shared drives)
 4. **Draft an intro email** to the client and the new owner in Gmail drafts. Don't send it.
 5. **In team mode**, change the `Owner` field to the new CSM, commit and push, so the folder moves with the account and the full history stays with it.

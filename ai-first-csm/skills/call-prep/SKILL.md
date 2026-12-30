@@ -12,9 +12,9 @@ description: Prepare a CSM for an upcoming client call. Use when the CSM runs /c
    - Purpose of the call, and what a good outcome looks like
    - What's changed since last time
    - Open items and promises we made
-   - Risks to handle, and opportunities to raise
+   - Risks to handle, and opportunities to raise, with the colleague to involve from `context/team.md` where one is listed
    - Suggested agenda and 3–5 questions to ask
    - Attendee notes
 5. **Update the account summary.** Add an update log line to `README.md` ("Call prep for {date}") and refresh the **Last updated** stamp.
 
-Keep the brief to one page. Show it in chat as well.
+Keep the brief to one page. Show it in chat as well. If `context/me/targets.md` is filled in, say in chat which targets this account affects. Don't write targets into the brief, because teammates can see it in a shared workspace.

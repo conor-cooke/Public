@@ -6,11 +6,12 @@ A Claude Code toolkit that gives customer success managers a structured, AI-read
 
 ## How it works
 1. **Install** the toolkit and run `/csm-setup`.
-2. **Connect your tools.** Setup checks for Gmail, Google Calendar and Google Drive, asks which CRM you use, and helps you connect it (via Claude's connector directory or your company's MCP server). No CRM access? It can work from a CSV or Google Sheet instead.
-3. **Find your book.** It pulls the accounts you own from the CRM, splits them into **current** and **past** clients, and asks you to confirm the lists.
-4. **Build the workspace.** It creates a folder for each client, filled with what the CRM knows.
-5. **Import context.** Point it at local or Google Drive folders with existing account plans, decks and notes. It can **copy** them into each client's folder or **summarise** them into the client's notes. Originals are never moved or deleted.
-6. **Use the skills** day to day. Every skill keeps each client's account summary up to date.
+2. **Connect your tools.** Setup checks for Gmail, Google Calendar, Google Drive and (optionally) Slack, asks which CRM you use, and helps you connect it (via Claude's connector directory or your company's MCP server). No CRM access? It can work from a CSV or Google Sheet instead.
+3. **Add your context.** Tell it your role, targets, team and company structure, or share a job description or a screenshot of your org chart. It can also look at Slack groups to help map your team. You confirm everything before it's saved, and you can skip any of it.
+4. **Find your book.** It pulls the accounts you own from the CRM, splits them into **current** and **past** clients, and asks you to confirm the lists.
+5. **Build the workspace.** It creates a folder for each client, filled with what the CRM knows.
+6. **Import client files.** Point it at local or Google Drive folders with existing account plans, decks and notes. It can **copy** them into each client's folder or **summarise** them into the client's notes. Originals are never moved or deleted.
+7. **Use the skills** day to day. Every skill keeps each client's account summary up to date.
 
 ## Local or shared
 The workspace is just folders and Markdown, so you can use it two ways:
@@ -21,6 +22,10 @@ The workspace is just folders and Markdown, so you can use it two ways:
 ```
 csm-workspace/
 ├── CLAUDE.md                      # workspace rules for Claude
+├── context/
+│   ├── me/                        # your role and targets: personal, never shared
+│   ├── team.md                    # colleagues, reporting lines, escalation routes
+│   └── company.md                 # products, structure, who owns what
 ├── clients/
 │   ├── current/
 │   │   └── {client}/
@@ -42,10 +47,13 @@ Every client folder has a `README.md` showing the account **as it stands right n
 
 It carries a **Last updated** date and time stamp and an **update log**. Every skill or session that touches the folder refreshes the summary and adds a log line, so you always know how current it is and what changed.
 
+### Your context
+The skills use `context/` to flag the accounts that matter most to your targets and the colleague to involve. In a team repo, `context/me/` is ignored by Git, so your targets stay on your machine. Targets never go into QBRs, emails or anything else a client sees.
+
 ## Skills
 | Command | What it does |
 |---|---|
-| `/csm-setup` | Connects your tools, finds your clients, builds the workspace and imports existing files |
+| `/csm-setup` | Connects your tools, learns your role and team, finds your clients, builds the workspace and imports existing files |
 | `/call-prep` | A one-page brief before a client call: context, attendees, risks, agenda and questions |
 | `/meeting-notes` | Turns notes or a transcript into structured notes and actions, and updates the client folder |
 | `/qbr-builder` | A QBR narrative, slide outline and talking points from real account data |
@@ -56,6 +64,7 @@ It carries a **Last updated** date and time stamp and an **update log**. Every s
 - `setup/SKILL.md`: the `/csm-setup` skill
 - `skills/`: the pre-made CSM skills
 - `templates/client/`: the folder template for each client
+- `templates/context/`: templates for your role, targets, team and company
 - `templates/workspace-CLAUDE.md`: workspace rules
 
 ## Principles
